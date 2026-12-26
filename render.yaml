@@ -1,0 +1,21 @@
+# External PostgreSQL only. No Render database or disk.
+services:
+  - type: web
+    name: ratec
+    runtime: node
+    plan: free
+    region: virginia
+    autoDeployTrigger: "off"
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: ">=22.13.0 <23"
+      - key: DATABASE_URL
+        sync: false
+

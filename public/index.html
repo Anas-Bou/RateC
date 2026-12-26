@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RateC — Rate the world</title>
+    <meta
+      name="description"
+      content="Find country ratings from visitors and residents. Rate the places you’ve been and save countries for your next trip."
+    />
+    <link rel="icon" href="/logo.svg" />
+    <link rel="preload" href="/sans.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/serif.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <div class="identity">
+          <a class="brand" href="#explore"><img src="/logo.svg" alt="" width="39" height="39" />RateC</a
+          ><button hidden class="badge" data-action="help" title="This preview includes sample ratings">
+            Demo
+          </button>
+        </div>
+        <nav aria-label="Main">
+          <a href="#explore">Explore</a>
+          <a href="#saved">Saved</a>
+          <a href="#ratings">My ratings</a>
+        </nav>
+        <button class="primary" data-action="pick">
+          <svg class="icon"><use href="/icons.svg#Plus" /></svg>Rate a country
+        </button>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Rate the <em>world.</em></h1>
+          <p id="subtitle">Country ratings from visitors and residents.</p>
+          <label class="search">
+            <svg class="icon"><use href="/icons.svg#Search" /></svg>
+            <input
+              type="search"
+              aria-label="Search countries"
+              id="search"
+              placeholder="Search countries..."
+              autocomplete="off"
+            />
+            <kbd>/</kbd>
+          </label>
+        </div>
+        <img src="/landmarks.png" alt="" fetchpriority="high" width="1960" height="800" />
+      </section>
+      <div class="toolbar">
+        <div id="regions" role="group" aria-label="Filter by region"></div>
+        <label class="sort">
+          <svg class="icon"><use href="/icons.svg#ArrowUpDown" /></svg>
+          <span id="sortName">Top rated</span>
+          <svg class="icon"><use href="/icons.svg#ChevronDown" /></svg>
+          <select aria-label="Sort countries" id="sort">
+            <option value="top">Top rated</option>
+            <option value="most">Most rated</option>
+            <option value="name">Name A–Z</option>
+            <option value="low">Lowest rated</option>
+          </select>
+        </label>
+      </div>
+      <p class="sr" id="status" role="status"></p>
+      <div id="grid"><p>Loading countries…</p></div>
+      <div class="more"></div>
+    </main>
+    <footer class="wrap">
+      <span>RateC <span id="demo"></span></span>
+      <a href="/privacy">Privacy policy</a>
+      <button data-action="help">How ratings work</button>
+    </footer>
+    <dialog aria-labelledby="modalTitle"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
