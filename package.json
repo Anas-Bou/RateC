@@ -10,7 +10,8 @@
     "dev": "node server.js --demo",
     "start": "node server.js",
     "test": "node --test tests/*.test.js",
-    "test:ui": "node tests/browser.js"
+    "test:ui": "node tests/browser.js",
+    "build": "node scripts/build-pages.js"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^6.0.0",
