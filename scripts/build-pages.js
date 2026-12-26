@@ -11,5 +11,5 @@ writeFileSync('dist/icons.svg', sprite);
 writeFileSync('dist/_routes.json', JSON.stringify({ version: 1, include: ['/api/*'], exclude: [] }));
 writeFileSync('dist/_headers', `/*
   X-Content-Type-Options: nosniff
-  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; object-src 'none'; base-uri 'none'
 `);
