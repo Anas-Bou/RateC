@@ -337,6 +337,18 @@ kbd {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px 21px;
 }
+.loading-notice {
+  grid-column: 1 / -1;
+  color: var(--muted);
+}
+.loading-card {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.loading-card .info {
+  padding: 16px;
+}
 article {
   position: relative;
   border-radius: 17px;

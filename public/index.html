@@ -67,7 +67,13 @@
         </label>
       </div>
       <p class="sr" id="status" role="status"></p>
-      <div id="grid"><p>Loading countries…</p></div>
+      <div id="grid" aria-busy="true">
+        <p class="loading-notice" role="status">Loading live ratings… The first visit can take a moment.</p>
+        <article class="loading-card"><img class="photo" src="/photos/JP.webp" alt=""><span class="info"><span class="row"><strong><img class="flag" src="/flags/JP.svg" alt="">Japan</strong></span><span class="meta">Loading ratings…</span></span></article>
+        <article class="loading-card"><img class="photo" src="/photos/CH.webp" alt=""><span class="info"><span class="row"><strong><img class="flag" src="/flags/CH.svg" alt="">Switzerland</strong></span><span class="meta">Loading ratings…</span></span></article>
+        <article class="loading-card"><img class="photo" src="/photos/IT.webp" alt=""><span class="info"><span class="row"><strong><img class="flag" src="/flags/IT.svg" alt="">Italy</strong></span><span class="meta">Loading ratings…</span></span></article>
+        <article class="loading-card"><img class="photo" src="/photos/FR.webp" alt=""><span class="info"><span class="row"><strong><img class="flag" src="/flags/FR.svg" alt="">France</strong></span><span class="meta">Loading ratings…</span></span></article>
+      </div>
       <div class="more"></div>
     </main>
     <footer class="wrap">

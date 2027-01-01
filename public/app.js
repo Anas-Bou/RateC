@@ -778,7 +778,9 @@ try {
     $('#demo').textContent = '· Demo with sample ratings';
     $('.badge').hidden = false;
   }
+  $('#grid').removeAttribute('aria-busy');
   navigate();
 } catch {
-  $('#grid').innerHTML = '<p>Unable to load countries. <a href="/">Try again</a></p>';
+  $('#grid').removeAttribute('aria-busy');
+  $('#grid').innerHTML = '<p>Unable to load ratings right now. <a href="/">Try again</a></p>';
 }
